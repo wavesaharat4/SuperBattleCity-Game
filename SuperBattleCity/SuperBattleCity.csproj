@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8C2CC3F8-79AD-49DB-BB74-266236315393}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SuperBattleCity</RootNamespace>
+    <AssemblyName>SuperBattleCity</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BattleField.cs" />
+    <Compile Include="Bullet.cs" />
+    <Compile Include="EnemyTank.cs" />
+    <Compile Include="ExplodeAllEnemies.cs" />
+    <Compile Include="formLeaderBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formLeaderBoard.Designer.cs">
+      <DependentUpon>formLeaderBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formMainMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formMainMenu.Designer.cs">
+      <DependentUpon>formMainMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameController.cs" />
+    <Compile Include="GameForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameForm.Designer.cs">
+      <DependentUpon>GameForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HeadQuarter.cs" />
+    <Compile Include="HQshield.cs" />
+    <Compile Include="Item.cs" />
+    <Compile Include="ItemType.cs" />
+    <Compile Include="PlayerTank.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="StarUpgrade.cs" />
+    <Compile Include="TankShield.cs" />
+    <Compile Include="TimeStop.cs" />
+    <Compile Include="Wall.cs" />
+    <EmbeddedResource Include="formLeaderBoard.resx">
+      <DependentUpon>formLeaderBoard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formMainMenu.resx">
+      <DependentUpon>formMainMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameForm.resx">
+      <DependentUpon>GameForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TankDown.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TankRight.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TankLeft.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TankUp.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bullet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTankUp.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTankRight.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTankLeft.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTankDown.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Iron.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bricks.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HeadQuarter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\destroyedHqImage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TimeStop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Explode.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HQShield.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TankShield.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\StarUpgrade.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TankShieldDown.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TankShieldRight.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TankShieldLeft.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TankShieldUp.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HeadQuarterActivateShield.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank3Down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank3Left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank3Up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank3Right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank2Right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank2Down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank2Left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank2Up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank4Right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank4Up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank4Left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EnemyTank4Down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallhit.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\break.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\explosion.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\start.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shot.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logo.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Click.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\victory.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gameover.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\item.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tankmoving.wav" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
